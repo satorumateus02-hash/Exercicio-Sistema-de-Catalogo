@@ -1,0 +1,35 @@
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.GeneratedMSBuildEditorConfig.editorconfig
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfoInputs.cache
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfo.cs
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.csproj.CoreCompileInputs.cache
+D:\c# 19.03\bin\Debug\net10.0\c# 19.03.exe
+D:\c# 19.03\bin\Debug\net10.0\c# 19.03.deps.json
+D:\c# 19.03\bin\Debug\net10.0\c# 19.03.runtimeconfig.json
+D:\c# 19.03\bin\Debug\net10.0\c# 19.03.dll
+D:\c# 19.03\bin\Debug\net10.0\c# 19.03.pdb
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.dll
+D:\c# 19.03\obj\Debug\net10.0\refint\c# 19.03.dll
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.pdb
+D:\c# 19.03\obj\Debug\net10.0\c# 19.03.genruntimeconfig.cache
+D:\c# 19.03\obj\Debug\net10.0\ref\c# 19.03.dll
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.dll
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\refint\c# 19.03.dll
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.pdb
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfoInputs.cache
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfo.cs
+D:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.csproj.CoreCompileInputs.cache
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.GeneratedMSBuildEditorConfig.editorconfig
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfoInputs.cache
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.AssemblyInfo.cs
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.csproj.CoreCompileInputs.cache
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.dll
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\refint\c# 19.03.dll
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.pdb
+E:\Nova pasta\c# 19.03\bin\Debug\net10.0\c# 19.03.exe
+E:\Nova pasta\c# 19.03\bin\Debug\net10.0\c# 19.03.deps.json
+E:\Nova pasta\c# 19.03\bin\Debug\net10.0\c# 19.03.runtimeconfig.json
+E:\Nova pasta\c# 19.03\bin\Debug\net10.0\c# 19.03.dll
+E:\Nova pasta\c# 19.03\bin\Debug\net10.0\c# 19.03.pdb
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\c# 19.03.genruntimeconfig.cache
+E:\Nova pasta\c# 19.03\obj\Debug\net10.0\ref\c# 19.03.dll
